@@ -47,7 +47,7 @@ My research interests lie in **Efficient Multimodal/Omni-modal LLMs, Agentic RL 
 
 <div class='paper-box-text' markdown="1">
 
-[OmniSelect: Dynamic Modality-Aware Token Compression for Omni-modal Large Language Models](https://arxiv.org/pdf/2605.18041v1)
+[OmniSelect: Dynamic Modality-Aware Token Compression for Omni-modal Large Language Models](https://arxiv.org/pdf/2605.18041v2)
 
 **Morunliu Yang<sup>*</sup>**, Ruotao Xu<sup>*</sup>, Le Li, Yue Wang, Jianxin Zhang, Juntao Li, Yihang Lou, Siwei Feng, Peifeng Li  
 <sup>*</sup> Equal contribution
