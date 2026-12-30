@@ -12,7 +12,11 @@
       <div class="paper-meta">
         <span class="venue">{{ pub.venue | escape }}</span>
         <span>{{ pub.rank }}</span>
-        <span class="en">Accepted</span><span class="zh">已录用</span>
+        {% if pub.id == "dca2" %}
+          <span class="en">Under Review</span><span class="zh">审稿中</span>
+        {% else %}
+          <span class="en">Accepted</span><span class="zh">已录用</span>
+        {% endif %}
       </div>
       <h3><a href="{{ pub.paper }}">{{ pub.title }}</a></h3>
       {% capture highlighted_name %}<strong>{{ site.author.name }}</strong>{% endcapture %}
