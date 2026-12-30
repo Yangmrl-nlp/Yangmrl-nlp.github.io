@@ -1,3 +1,24 @@
+- id: dca2
+  name: DCA²
+  title: "DCA²: Direction-Corrected Adaptive Cache Reuse for Efficient Multimodal Diffusion Inference"
+  authors: "Morunliu Yang*, Xiaoyang Weng*, Yanyan Lu, Xuan Sun, Jin Tao, Kaien Peng, Juntao Li"
+  venue: Under Review
+  period: 2026.07 – 2026.11
+  topic: Efficient Multimodal Diffusion Inference
+  topic_zh: 基于方向纠偏的缓存复用加速多模态扩散模型推理
+  image: DCA2.png
+  width: 1818
+  height: 850
+  paper: https://arxiv.org/pdf/2612.46222
+  code: https://github.com/Yangmrl-nlp/Direction-Corrected-Adaptive-Cache
+  citation:
+    type: article
+    key: yang2026dca2underlinedirectionunderlinecorrectedunderlineadaptiveunderlinecache
+    year: 2026
+    fields:
+      journal: "arXiv preprint arXiv:2612.46222"
+
+
 - id: omniselect
   name: OmniSelect
   title: "OmniSelect: Dynamic Modality-Aware Token Compression for Efficient Omni-modal Large Language Models"
