@@ -2,7 +2,7 @@
   name: DCA²
   title: "DCA²: Direction-Corrected Adaptive Cache Reuse for Efficient Multimodal Diffusion Inference"
   authors: "Morunliu Yang*, Xiaoyang Weng*, Yanyan Lu, Xuan Sun, Jin Tao, Kaien Peng, Juntao Li"
-  venue: Under Review
+  venue: arXiv
   period: 2026.07 – 2026.11
   topic: Efficient Multimodal Diffusion Inference
   topic_zh: 基于方向纠偏的缓存复用加速多模态扩散模型推理
