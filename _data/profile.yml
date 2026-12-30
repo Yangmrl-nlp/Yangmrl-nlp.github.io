@@ -1,0 +1,32 @@
+interests:
+  - en: Efficient multimodal and omni-modal LLMs
+    zh: 高效多模态与全模态大语言模型
+  - en: Agentic reinforcement learning for multimodal LLMs
+    zh: 多模态大语言模型的智能体强化学习
+  - en: Hallucination mitigation in multimodal LLMs
+    zh: 多模态大语言模型的幻觉缓解
+  - en: Efficient video diffusion models
+    zh: 高效视频扩散模型
+
+honors:
+  - en: "<strong>Bronze Medal</strong> · ICPC Regional Contest, Kunming"
+    zh: "<strong>铜牌</strong> · ICPC 区域赛（昆明站）"
+  - en: "<strong>Bronze Medal</strong> · ICPC National Invitational Contest, Xi’an"
+    zh: "<strong>铜牌</strong> · ICPC 全国邀请赛（西安站）"
+  - en: "<strong>Bronze Medal</strong> · ICPC National Invitational Contest, Wuhan"
+    zh: "<strong>铜牌</strong> · ICPC 全国邀请赛（武汉站）"
+  - en: "<strong>Individual Third Prize</strong> · 9th and 10th Group Programming Ladder Tournament (GPLT), National Finals"
+    zh: "<strong>个人三等奖</strong> · 第九届、第十届团体程序设计天梯赛全国总决赛"
+
+education:
+  - school: Soochow University
+    school_zh: 苏州大学
+    en: M.S. in Artificial Intelligence
+    zh: 人工智能硕士
+    period: 2025.09 – 2028.06
+    expected: true
+  - school: Xi’an Technological University
+    school_zh: 西安工业大学
+    en: B.E. in Software Engineering
+    zh: 软件工程学士
+    period: 2021.09 – 2025.06

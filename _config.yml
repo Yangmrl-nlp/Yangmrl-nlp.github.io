@@ -7,8 +7,10 @@
 
 # Site Settings
 title                    : "Morunliu Yang" 
-description              : "Academic homepage of Morunliu Yang."
-repository               : "Yangmrl-nlp/Yangmrl.github.io"
+description              : "Morunliu Yang (杨墨润柳), M.S. student at Soochow University. Research on efficient multimodal language models, agentic RL and video diffusion."
+url                      : "https://yangmrl-nlp.github.io"
+baseurl                  : ""
+repository               : "Yangmrl-nlp/Yangmrl-nlp.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -80,7 +82,9 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
   - Rakefile
+  - run_server.sh
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor

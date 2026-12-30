@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · 杨墨润柳</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <meta property="og:title" content="{{ site.title }} · 杨墨润柳">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="{{ '/' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/pixel/day.webp' | absolute_url }}">
+  {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+  {% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">{% endif %}
+  {% if site.baidu_site_verification %}<meta name="baidu-site-verification" content="{{ site.baidu_site_verification }}">{% endif %}
+  <link rel="icon" type="image/svg+xml" href="assets/pixel/block.svg">
+  <link rel="preload" href="assets/fonts/jersey-10.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Restore preferences before the first paint, even on a slow connection.
+    try {
+      if (localStorage.getItem('theme') === 'night') document.documentElement.dataset.theme = 'night';
+      if (localStorage.getItem('language') === 'zh-Hans') document.documentElement.lang = 'zh-Hans';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script defer src="assets/js/home.js"></script>
+  {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+</head>
+<body>
+  <a class="skip" href="#about-me"><span class="en">Skip to content</span><span class="zh">跳至正文</span></a>
+  {% include pixel/header.html %}
+  <main>
+    {% include pixel/hero.html %}
+    <div class="shell panels">
+      <section id="about-me" class="panel">
+        <div class="heading">
+          <h2><img src="assets/pixel/sprout.svg" alt=""><span class="en">About Me</span><span class="zh">关于我</span></h2>
+          <a class="photo-link" href="{{ site.author.avatar }}" data-preview="{{ site.author.name }} · 杨墨润柳">
+            <img src="assets/pixel/camera.svg" alt=""><span class="en">Photo</span><span class="zh">照片</span>
+          </a>
+        </div>
+        {{ content }}
+        <h3><span class="en">Research Interests</span><span class="zh">研究方向</span></h3>
+        <ul class="topics">
+          {% for item in site.data.profile.interests %}
+          <li><span class="en">{{ item.en }}</span><span class="zh">{{ item.zh }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
+      <section id="news" class="panel">
+        <h2><img src="assets/pixel/bell.svg" alt=""><span class="en">News</span><span class="zh">近期动态</span></h2>
+        <ol class="news-list">
+          {% for item in site.data.news %}
+          <li>
+            <time datetime="{{ item.date }}">{{ item.date | replace: "-", "." }}</time>
+            {% if item.paper %}<a href="#{{ item.paper }}">{% else %}<div>{% endif %}
+              <span class="en">{{ item.en }}</span><span class="zh">{{ item.zh }}</span>
+            {% if item.paper %}</a>{% else %}</div>{% endif %}
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% include pixel/publications.html %}
+      {% include pixel/background.html %}
+    </div>
+  </main>
+  <footer class="shell">
+    <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+    <a href="#top"><span class="en">Back to top</span><span class="zh">返回顶部</span> ↑</a>
+  </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <div class="viewer-bar">
+      <strong id="caption"></strong>
+      <form method="dialog"><button class="square" aria-label="Close" data-en="Close" data-zh="关闭" autofocus>×</button></form>
+    </div>
+    <img alt="">
+  </dialog>
+</body>
+</html>

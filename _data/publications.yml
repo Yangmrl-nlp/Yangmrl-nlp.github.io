@@ -1,0 +1,70 @@
+- id: omniselect
+  name: OmniSelect
+  title: "OmniSelect: Dynamic Modality-Aware Token Compression for Efficient Omni-modal Large Language Models"
+  authors: "Morunliu Yang*, Ruotao Xu*, Le Li, Yue Wang, Jianxin Zhang, Juntao Li, Yihang Lou, Siwei Feng, Peifeng Li"
+  venue: NeurIPS 2026
+  rank: CCF-A
+  period: 2026.02 – 2026.05
+  topic: Dynamic modality-aware token compression for omni-modal LLMs
+  topic_zh: 面向全模态大语言模型的动态模态感知词元压缩
+  image: OmniSelect.png
+  width: 1818
+  height: 850
+  paper: https://arxiv.org/pdf/2605.18041v2
+  code: https://github.com/Yangmrl-nlp/OmniSelect
+  citation:
+    type: article
+    key: yang2026omniselect
+    year: 2026
+    fields:
+      journal: "arXiv preprint arXiv:2605.18041"
+      doi: 10.48550/arXiv.2605.18041
+
+- id: ald2
+  name: ALD²
+  title: "ALD²: Adaptive Layer-wise Denoising Decoding for Hallucinations Mitigation in Large Vision-Language Models"
+  authors: "Yuechi Zhou*, Morunliu Yang*, Jiaxu Zhang, Juntao Li, Siwei Feng"
+  venue: Information Processing & Management
+  rank: CAS Q1 Top, CCF-B
+  period: 2025.09 – 2025.12
+  topic: Hallucination mitigation in large vision-language models
+  topic_zh: 缓解大型视觉语言模型中的幻觉
+  image: ALW.png
+  width: 2146
+  height: 1148
+  paper: https://www.sciencedirect.com/science/article/abs/pii/S0306457326002608
+  code: https://github.com/Yangmrl-nlp/Adaptive-Layer-wise-Denoising-Decoding
+  citation:
+    type: article
+    key: zhou2026ald2
+    year: 2026
+    fields:
+      journal: 'Information Processing \& Management'
+      volume: 63
+      number: "7, Part B"
+      pages: 104869
+      doi: 10.1016/j.ipm.2026.104869
+
+- id: batonvoice
+  name: BatonVoice
+  title: "BatonVoice: An Operationalist Framework for Enhancing Controllable Speech Synthesis with Linguistic Intelligence from LLMs"
+  authors: "Yue Wang, Ruotian Ma, Xingyu Chen, Zhengliang Shi, Morunliu Yang, Wanshun Chen, Huang Liu, Jiadi Yao, Xin He, Qu Yang, Qingxuan Jiang, Fanghua Ye, Juntao Li, Zhaopeng Tu, Xiaolong Li, Liefeng Bo, Min Zhang"
+  venue: ACL 2026 Main
+  rank: CCF-A
+  period: 2025.09 – 2025.11
+  topic: Controllable speech synthesis using the linguistic intelligence of LLMs
+  topic_zh: 利用大语言模型的语言智能实现可控语音合成
+  image: Batonvoice.png
+  width: 1812
+  height: 554
+  paper: https://aclanthology.org/2026.acl-long.2165.pdf
+  code: https://github.com/wangyuenlp/batonvoice
+  citation:
+    type: inproceedings
+    key: wang-etal-2026-batonvoice
+    year: 2026
+    fields:
+      booktitle: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+      publisher: Association for Computational Linguistics
+      pages: "46683--46697"
+      doi: 10.18653/v1/2026.acl-long.2165

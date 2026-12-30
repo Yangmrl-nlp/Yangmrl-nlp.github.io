@@ -1,0 +1,30 @@
+{% assign author = site.author %}
+<div class="hero">
+  <div class="scene" aria-hidden="true">
+    <div class="bubble"><img src="assets/pixel/heart.svg" alt=""></div>
+  </div>
+  <div class="shell hero-content">
+    <h1>
+      <span class="en">{{ author.name }}</span><span class="zh">杨墨润柳</span>
+    </h1>
+    <p class="role">
+      <span class="en">M.S. Student at <a href="https://opennlg.cn/">OpenNLG</a>, Soochow University</span>
+      <span class="zh">苏州大学 · <a href="https://opennlg.cn/">OpenNLG</a> · 人工智能硕士生</span>
+    </p>
+    <p class="location">
+      <img src="assets/pixel/pin.svg" alt="">
+      <span class="en">{{ author.location }}</span><span class="zh">中国，苏州</span>
+    </p>
+    <div class="links">
+      <a class="action primary" href="mailto:{{ author.email }}">
+        <img src="assets/pixel/mail.svg" alt=""><span class="en">Email</span><span class="zh">邮箱</span>
+      </a>
+      <a class="action" href="{{ author.googlescholar | escape }}">
+        <img src="assets/pixel/degree.svg" alt=""><span class="en">Google Scholar</span><span class="zh">谷歌学术</span>
+      </a>
+      <a class="action" href="https://github.com/{{ author.github }}">
+        {% include pixel/github.html %} GitHub
+      </a>
+    </div>
+  </div>
+</div>

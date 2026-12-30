@@ -1,0 +1,26 @@
+<section id="honors-and-awards" class="panel">
+  <h2><img src="assets/pixel/trophy.svg" alt=""><span class="en">Honors &amp; Awards</span><span class="zh">荣誉与奖项</span></h2>
+  <ul class="awards">
+    {% for item in site.data.profile.honors %}
+    <li>
+      <img src="assets/pixel/{% if forloop.last %}star{% else %}medal{% endif %}.svg" alt="">
+      <span class="en">{{ item.en }}</span><span class="zh">{{ item.zh }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<section id="educations" class="panel">
+  <h2><img src="assets/pixel/degree.svg" alt=""><span class="en">Education</span><span class="zh">教育经历</span></h2>
+  <ol class="schools">
+    {% for item in site.data.profile.education %}
+    <li>
+      <div class="dates">
+        {{ item.period }}
+        {% if item.expected %}<span class="en">(expected)</span><span class="zh">（预计）</span>{% endif %}
+      </div>
+      <h3><span class="en">{{ item.school }}</span><span class="zh">{{ item.school_zh }}</span></h3>
+      <span class="en">{{ item.en }}</span><span class="zh">{{ item.zh }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

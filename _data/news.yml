@@ -1,0 +1,19 @@
+- date: "2026-09"
+  paper: omniselect
+  en: 'OmniSelect was accepted at <strong>NeurIPS 2026</strong>.'
+  zh: 'OmniSelect 被 <strong>NeurIPS 2026</strong> 录用。'
+- date: "2026-05"
+  paper: omniselect
+  en: 'We released OmniSelect on arXiv with code.'
+  zh: '发布 OmniSelect 的 arXiv 预印本和代码。'
+- date: "2026-04"
+  paper: ald2
+  en: 'ALD² was accepted by <strong>Information Processing &amp; Management</strong>. Code is available.'
+  zh: 'ALD² 被 <strong>Information Processing &amp; Management</strong> 录用，代码已开源。'
+- date: "2026-04"
+  paper: batonvoice
+  en: 'BatonVoice was accepted to the main conference at <strong>ACL 2026</strong>.'
+  zh: 'BatonVoice 被 <strong>ACL 2026 主会</strong>录用。'
+- date: "2025-09"
+  en: 'I started my M.S. in Artificial Intelligence at Soochow University.'
+  zh: '进入苏州大学攻读人工智能硕士学位。'

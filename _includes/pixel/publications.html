@@ -1,0 +1,40 @@
+<section id="publications" class="panel">
+  <h2><img src="assets/pixel/book.svg" alt=""><span class="en">Publications</span><span class="zh">学术论文</span></h2>
+  {% for pub in site.data.publications %}
+  <article id="{{ pub.id }}" class="paper">
+    <a class="figure" href="images/{{ pub.image }}" data-preview="{{ pub.name }}">
+      <img loading="lazy" width="{{ pub.width }}" height="{{ pub.height }}" alt="{{ pub.name }} diagram" src="images/{{ pub.image }}">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/>
+      </svg>
+    </a>
+    <div>
+      <div class="paper-meta">
+        <span class="venue">{{ pub.venue | escape }}</span>
+        <span>{{ pub.rank }}</span>
+        <span class="en">Accepted</span><span class="zh">已录用</span>
+      </div>
+      <h3><a href="{{ pub.paper }}">{{ pub.title }}</a></h3>
+      {% capture highlighted_name %}<strong>{{ site.author.name }}</strong>{% endcapture %}
+      <p class="authors">{{ pub.authors | replace: site.author.name, highlighted_name | replace: '*', '<sup>*</sup>' }}</p>
+      {% if pub.authors contains '*' %}
+        <p class="equal"><sup>*</sup> <span class="en">Equal contribution</span><span class="zh">共同一作</span></p>
+      {% endif %}
+      <div class="resources">
+        <div class="links">
+          <a class="action" href="{{ pub.paper }}">
+            <svg viewBox="0 0 18 18" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 1h8l4 4v12H3zM10 1v5h5M6 9h6m-6 4h6"/></svg>
+            <span class="en">Paper</span><span class="zh">原文</span>
+          </a>
+          <a class="action" href="{{ pub.code }}">{% include pixel/github.html %}<span class="en">Code</span><span class="zh">代码</span></a>
+        </div>
+        <details>
+          <summary><span class="en">Details &amp; BibTeX</span><span class="zh">详情与引用</span></summary>
+          <p>{{ pub.period }} · <span class="en">{{ pub.topic }}</span><span class="zh">{{ pub.topic_zh }}</span></p>
+          {% if pub.citation %}{% include pixel/citation.html %}{% endif %}
+        </details>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</section>

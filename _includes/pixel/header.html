@@ -1,0 +1,22 @@
+<header>
+  <div class="shell navbar">
+    <a class="brand" href="#top"><img src="assets/pixel/block.svg" alt="">Yangmrl</a>
+    <nav id="navigation" aria-label="Main" data-en="Main" data-zh="主导航">
+      {% for item in site.data.navigation.main %}
+      <a href="{{ item.url }}"><span class="en">{{ item.title }}</span><span class="zh">{{ item.zh }}</span></a>
+      {% endfor %}
+    </nav>
+    <div class="controls" hidden>
+      <button class="square" id="language" type="button">
+        <span class="en" lang="zh-Hans" aria-label="切换到中文">中</span><span class="zh" lang="en" aria-label="Switch to English">EN</span>
+      </button>
+      <button class="square" id="theme" type="button" data-en="Night mode" data-zh="夜间模式" aria-pressed="false">
+        <img class="moon" src="assets/pixel/moon.svg" alt="">
+        <img class="sun" src="assets/pixel/sun.svg" alt="">
+      </button>
+      <button class="square" id="menu" type="button" aria-controls="navigation" aria-expanded="false" data-en="Menu" data-zh="菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>

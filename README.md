@@ -1,3 +1,29 @@
+# Morunliu Yang · 杨墨润柳
+
+[Academic homepage](https://yangmrl-nlp.github.io/) · Built with Jekyll and adapted from AcadHomepage.
+
+## Updating the homepage
+
+| Content | Source |
+| --- | --- |
+| English and Chinese biography | [About](./_pages/about.md) |
+| Email, GitHub, Scholar and portrait | [Site configuration](./_config.yml) |
+| Affiliation and contact buttons | [Hero](./_includes/pixel/hero.html) |
+| Latest updates | [News](./_data/news.yml) |
+| Papers, figures, project links and BibTeX | [Publications](./_data/publications.yml) |
+| Interests, awards and education | [Profile](./_data/profile.yml) |
+| Menu labels and anchors | [Navigation](./_data/navigation.yml) |
+
+Add new entries at the top of the relevant YAML list. For paper announcements, set `paper` to the publication’s unique `id`. Omit `paper` for general news. Use `YYYY-MM` for news dates. List authors separated by commas and mark equal contributions with `*`. The citation template automatically removes the markers and formats the author list for BibTeX.
+
+The [home layout](./_layouts/home.html) uses [pixel illustrations](./assets/pixel/), [CSS](./assets/css/home.css) and [vanilla JavaScript](./assets/js/home.js). The two landscapes were generated with ImageGen. Jersey 10 and DM Sans are served locally with their SIL Open Font Licenses in [assets/fonts](./assets/fonts/).
+
+## Local preview
+
+Run `bundle install`, then `bundle exec jekyll serve` and open <http://127.0.0.1:4000/>. Restart Jekyll after editing `_config.yml`. To test the production build, run `JEKYLL_ENV=production bundle exec jekyll build --baseurl ""`. The existing [GitHub Pages workflow](./.github/workflows/jekyll.yml) deploys pushes to `main`.
+
+<details>
+<summary>Original AcadHomepage template documentation</summary>
 
 <h1 align="center">
 AcadHomepage
@@ -70,3 +96,5 @@ Some examples:
 - AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
 - AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
 - AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+
+</details>

@@ -1,0 +1,12 @@
+{% assign cite = pub.citation %}
+{% capture bibtex %}@{{ cite.type }}{ {{- cite.key }},
+  title = { { {{- pub.title | replace: "²", "$^2$" -}} } },
+  author = { {{- pub.authors | remove: '*' | replace: ', ', ' and ' -}} },
+{% for field in cite.fields %}  {{ field[0] }} = { {{- field[1] -}} },
+{% endfor %}  year = { {{- cite.year -}} }
+}{% endcapture %}
+<div class="citation">
+  <pre>{{ bibtex | escape }}</pre>
+  <button type="button" hidden><span class="en">Copy BibTeX</span><span class="zh">复制 BibTeX</span></button>
+  <span role="status"></span>
+</div>
